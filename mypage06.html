@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- HTML: Form Tag (Block Tag) + Input/Select/Click Tag (Inline Tag) -->
+    <form action="" method="">
+      <!-- แบบป้อน -->
+      <label for="">ป้อนอะไรก็ได้: </label>
+      <input type="text" name="" id="" placeholder="input your name" />
+      <br /><br />
+      <label for="">ป้อนได้แต่ตัวเลข: </label>
+      <input type="number" name="" id="" placeholder="input your age" />
+      <br /><br />
+      <label for="">ป้อนรหัสผ่าน: </label>
+      <input type="password" name="" id="" placeholder="minimum 8 characters" />
+      <br /><br />
+      <label for="">ป้อนอีเมล์: </label>
+      <input type="email" name="" id="" placeholder="input name@mail.com" />
+      <br /><br />
+      <!-- แบบเลือก -->
+      <!-- ต้องเลือก และเลือกได้แค่ 1 -->
+      <label for="">สำหรับตัวเลือกน้อย:</label>
+      <input type="radio" name="gender" id="" />ชาย
+      <input type="radio" name="gender" id="" checked />หญิง
+      <input type="radio" name="gender" id="" />LGBTQ+
+      <input type="radio" name="gender" id="" />ไม่ระบุ <br /><br />
+      <label for="">สำหรับตัวเลือกเยอะ:</label>
+      <!-- select/option บางคนเรียก dropdown, combo box -->
+      <select name="" id="">
+        <option value="">กรุงเทพ</option>
+        <option value="">เชียงใหม่</option>
+        <option value="">ตราด</option>
+        <option value="">ระนอง</option>
+        <option value="" selected>ขอนแก่น</option>
+        <option value="">สุพรรณบุรี</option>
+      </select>
+      <br /><br />
+ 
+      <!-- ไม่จำเป็นต้องเลือก หากเลือก เลือกได้มากกว่า 1 -->
+      <label for="">อาหารที่ชอบ: </label>
+      <input type="checkbox" name="" id="" checked />KFC
+      <input type="checkbox" name="" id="" checked />Pizza Hat
+      <input type="checkbox" name="" id="" />Oishi
+      <input type="checkbox" name="" id="" />Teenoi
+      <input type="checkbox" name="" id="" />Burger King <br /><br />
+ 
+      <!-- เลือกไฟล์ -->
+      <label for="">เลือกรูป:</label>
+      <input type="file" name="" id="" accept="image/*" />
+      <br /><br />
+      <label for="">เลือกไฟล์ Word/PDF:</label>
+      <input type="file" name="" id="" accept=".doc, .docx, .pdf" />
+ 
+      <!-- เลือกวัน, เวลา, วันเวลา -->
+      <br /><br />
+      <label for="">วันเดือนปีที่เกิด:</label>
+      <input type="date" name="" id="" />
+      <br /><br />
+      <label for="">เวลาเกิด:</label>
+      <input type="time" name="" id="" />
+      <br /><br />
+      <label for="">วันเวลาเข้าเรียน:</label>
+      <input type="datetime-local" name="" id="" />
+      <br /><br />
+ 
+      <!-- แบบคลิกปุ่ม -->
+      <input type="submit" value="ตกลง/OK/Yes/Save/Update/Delete/Create" />
+      <br>
+      <input type="reset" value="ยกเลิก/Cancel/Clear">
+      <br>
+      <button>ใช้ได้ทุกอย่างทั้งแบบ submit/reset</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- HTML: Table Tag (Block Tag) -->
+    <!-- Table แบบที่ทุกแถวมีจำนวนคอลัมน์เท่ากัน -->
+    <table border="1" width="500px">
+        <tr>
+            <td>a</td>
+            <td>b</td>
+            <td>c</td>
+            <td>d</td>
+            <td>e</td>
+        </tr>
+        <tr>
+            <td>f</td>
+            <td>g</td>
+            <td>h</td>
+            <td>i</td>
+            <td>j</td>
+        </tr>
+        <tr>
+            <td>k</td>
+            <td>l</td>
+            <td>m</td>
+            <td>n</td>
+            <td>o</td>
+        </tr>
+    </table>
+
+    <br /><br />
+    <!-- Table แบบที่ทุกแถวมีจำนวนคอลัมน์เท่ากัน -->
+    <table border="1" width="500px">
+        <tr>
+            <td rowspan="2" colspan="2">a</td>
+            <td>b</td>
+            <td>c</td>
+            <td rowspan="2">d</td>
+        </tr>
+        <tr>
+            <td colspan="2">e</td>
+        </tr>
+        <tr>
+            <td rowspan="2">f</td>
+            <td colspan="3">g</td>
+            <td>h</td>
+        </tr>
+        <tr>
+            <td>i</td>
+            <td>j</td>
+            <td colspan="2">k</td>
+        </tr>
+    </table>
+
+    <br /><br />
+    <!-- Table แบบที่มี Header/Body/Footer -->
+    <table border="1" width="500px">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1111</td>
+                <td>สมชาย</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>2222</td>
+                <td>สมหญิง</td>
+                <td>55</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="2">รวม</th>
+                <td>75</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
